@@ -1,0 +1,495 @@
+{
+ "summary": {
+  "folders": 10,
+  "files": 8591,
+  "size": "38.9 GB",
+  "images": 7601,
+  "videos": 131
+ },
+ "categories": [
+  {
+   "folder": "0德国人来访",
+   "title": "德国人来访交流",
+   "desc": "琵琶结编织交流活动方案与实物照片",
+   "size": "15.0 GB",
+   "bytes": 16106244039,
+   "files": 24,
+   "images": 5,
+   "videos": 15,
+   "docs": 4,
+   "topExts": [
+    "MP4",
+    "JPG",
+    "DOCX",
+    "PPTX"
+   ],
+   "subfolders": [
+    {
+     "name": "琵琶结编织",
+     "count": 12
+    },
+    {
+     "name": "(根目录)",
+     "count": 11
+    }
+   ]
+  },
+  {
+   "folder": "wilcom绣花制版软件",
+   "title": "wilcom绣花制版软件",
+   "desc": "电脑绣花制版软件与花样资料",
+   "size": "113.9 MB",
+   "bytes": 119462919,
+   "files": 234,
+   "images": 0,
+   "videos": 0,
+   "docs": 1,
+   "topExts": [
+    "DLL",
+    "TCH",
+    "EXE",
+    "RSA"
+   ],
+   "subfolders": [
+    {
+     "name": "Wilcompjb_downcc",
+     "count": 232
+    },
+    {
+     "name": "(根目录)",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "folder": "丝带绣针法",
+   "title": "丝带绣针法",
+   "desc": "丝带绣基础针法图解与演示视频",
+   "size": "370.8 MB",
+   "bytes": 388820115,
+   "files": 119,
+   "images": 78,
+   "videos": 41,
+   "docs": 0,
+   "topExts": [
+    "JPG",
+    "FLV",
+    "JPEG"
+   ],
+   "subfolders": [
+    {
+     "name": "(根目录)",
+     "count": 119
+    }
+   ]
+  },
+  {
+   "folder": "中国结",
+   "title": "中国结",
+   "desc": "基础结、盘长、盘扣、双钱结、五彩绳与自制作品",
+   "size": "2.5 GB",
+   "bytes": 2678820043,
+   "files": 546,
+   "images": 521,
+   "videos": 13,
+   "docs": 7,
+   "topExts": [
+    "JPG",
+    "MP4",
+    "PPTX",
+    "FLV"
+   ],
+   "subfolders": [
+    {
+     "name": "徒手盘长实物图教程",
+     "count": 249
+    },
+    {
+     "name": "中国结基础教程",
+     "count": 80
+    },
+    {
+     "name": "双钱结饰品展示与制作",
+     "count": 43
+    },
+    {
+     "name": "中国结基础结应用作品",
+     "count": 41
+    },
+    {
+     "name": "中国结盘扣",
+     "count": 39
+    },
+    {
+     "name": "自制作品",
+     "count": 33
+    },
+    {
+     "name": "路丑丑老师徒手盘长",
+     "count": 33
+    },
+    {
+     "name": "五彩绳",
+     "count": 8
+    },
+    {
+     "name": "叶子结",
+     "count": 8
+    },
+    {
+     "name": "实心盘长",
+     "count": 5
+    },
+    {
+     "name": "(根目录)",
+     "count": 4
+    },
+    {
+     "name": "可DIY中国结作品",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "folder": "串珠作品",
+   "title": "串珠作品",
+   "desc": "串珠小动物与立体摆件实拍",
+   "size": "517.9 MB",
+   "bytes": 543012137,
+   "files": 32,
+   "images": 29,
+   "videos": 0,
+   "docs": 0,
+   "topExts": [
+    "JPG",
+    "TIF",
+    "DB",
+    "PSB"
+   ],
+   "subfolders": [
+    {
+     "name": "(根目录)",
+     "count": 32
+    }
+   ]
+  },
+  {
+   "folder": "十字绣",
+   "title": "十字绣",
+   "desc": "花鸟、人物、生肖、挂钟、卡套等图纸与用线笔记",
+   "size": "2.1 GB",
+   "bytes": 2275838314,
+   "files": 7309,
+   "images": 6732,
+   "videos": 0,
+   "docs": 12,
+   "topExts": [
+    "JPG",
+    "GIF",
+    "(无扩展名)",
+    "DB"
+   ],
+   "subfolders": [
+    {
+     "name": "qq临时图像",
+     "count": 4757
+    },
+    {
+     "name": "新建文件夹",
+     "count": 981
+    },
+    {
+     "name": "十字绣设计软件pcstitch 7.0 汉化破解云龙绿化版",
+     "count": 302
+    },
+    {
+     "name": "金鑫十字绣",
+     "count": 172
+    },
+    {
+     "name": "丝带绣",
+     "count": 112
+    },
+    {
+     "name": "纸巾盒",
+     "count": 97
+    },
+    {
+     "name": "钱包",
+     "count": 84
+    },
+    {
+     "name": "钟面图",
+     "count": 60
+    },
+    {
+     "name": "绝对PP的东东",
+     "count": 57
+    },
+    {
+     "name": "钟",
+     "count": 40
+    },
+    {
+     "name": "花系列卡套",
+     "count": 37
+    },
+    {
+     "name": "六尺牡丹（花开富贵）",
+     "count": 35
+    },
+    {
+     "name": "一本美丽的花花图案",
+     "count": 33
+    },
+    {
+     "name": "漂亮的包包",
+     "count": 30
+    },
+    {
+     "name": "圆形杯垫",
+     "count": 28
+    },
+    {
+     "name": "月色幽香",
+     "count": 27
+    },
+    {
+     "name": "(根目录)",
+     "count": 25
+    },
+    {
+     "name": "十字绣",
+     "count": 25
+    },
+    {
+     "name": "立体绣",
+     "count": 21
+    },
+    {
+     "name": "百福图",
+     "count": 20
+    },
+    {
+     "name": "金猪",
+     "count": 20
+    },
+    {
+     "name": "梅花映月",
+     "count": 16
+    },
+    {
+     "name": "鼠",
+     "count": 15
+    },
+    {
+     "name": "繁花似锦",
+     "count": 13
+    },
+    {
+     "name": "连年有余003",
+     "count": 13
+    },
+    {
+     "name": "梦幻独角兽",
+     "count": 12
+    },
+    {
+     "name": "富贵有余",
+     "count": 11
+    },
+    {
+     "name": "琴棋书画",
+     "count": 11
+    },
+    {
+     "name": "福禄寿-三星报喜-财神-----绝对清晰",
+     "count": 11
+    },
+    {
+     "name": "四小财神",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "folder": "在线课程建设（中国结手工编织《冰花结饰品》）",
+   "title": "在线课程建设（中国结手工编织《冰花结饰品》）",
+   "desc": "课程方案、步骤说明与作品展示",
+   "size": "6.9 MB",
+   "bytes": 7190959,
+   "files": 92,
+   "images": 85,
+   "videos": 0,
+   "docs": 7,
+   "topExts": [
+    "JPG",
+    "DOCX",
+    "TXT"
+   ],
+   "subfolders": [
+    {
+     "name": "情侣手机链步骤图",
+     "count": 27
+    },
+    {
+     "name": "极影双鱼座",
+     "count": 18
+    },
+    {
+     "name": "棒棒糖步骤图",
+     "count": 17
+    },
+    {
+     "name": "(根目录)",
+     "count": 16
+    },
+    {
+     "name": "十全结步骤图",
+     "count": 14
+    }
+   ]
+  },
+  {
+   "folder": "娱乐七巧板",
+   "title": "娱乐七巧板",
+   "desc": "七巧板拼图动图与图样",
+   "size": "275.7 KB",
+   "bytes": 282324,
+   "files": 26,
+   "images": 25,
+   "videos": 0,
+   "docs": 0,
+   "topExts": [
+    "GIF",
+    "SWF"
+   ],
+   "subfolders": [
+    {
+     "name": "printout",
+     "count": 25
+    },
+    {
+     "name": "(根目录)",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "folder": "徐汇华泾杯参赛作品",
+   "title": "徐汇华泾杯参赛作品",
+   "desc": "参赛作品成品图与素材",
+   "size": "392.9 MB",
+   "bytes": 412011891,
+   "files": 36,
+   "images": 32,
+   "videos": 0,
+   "docs": 0,
+   "topExts": [
+    "JPG",
+    "PSD"
+   ],
+   "subfolders": [
+    {
+     "name": "(根目录)",
+     "count": 18
+    },
+    {
+     "name": "素材",
+     "count": 18
+    }
+   ]
+  },
+  {
+   "folder": "钩编",
+   "title": "钩编",
+   "desc": "钩针衣物、披肩、玩偶与配饰，含教程图解与视频",
+   "size": "17.9 GB",
+   "bytes": 19252919340,
+   "files": 173,
+   "images": 94,
+   "videos": 62,
+   "docs": 15,
+   "topExts": [
+    "JPG",
+    "MP4",
+    "PNG",
+    "DOCX"
+   ],
+   "subfolders": [
+    {
+     "name": "钩编鞋子",
+     "count": 38
+    },
+    {
+     "name": "钩编小马",
+     "count": 24
+    },
+    {
+     "name": "钩针编织（叶子花围巾）",
+     "count": 24
+    },
+    {
+     "name": "钩针编织（小饰品）",
+     "count": 15
+    },
+    {
+     "name": "(根目录)",
+     "count": 13
+    },
+    {
+     "name": "钩针双色满天星开衫外套",
+     "count": 8
+    },
+    {
+     "name": "钩针编织（鞋子成品）",
+     "count": 7
+    },
+    {
+     "name": "外套1",
+     "count": 5
+    },
+    {
+     "name": "林萧喜欢钩衣服",
+     "count": 5
+    },
+    {
+     "name": "钩针编织（塑料环应用）",
+     "count": 5
+    },
+    {
+     "name": "夏日钩针背心",
+     "count": 4
+    },
+    {
+     "name": "手机挂绳",
+     "count": 4
+    },
+    {
+     "name": "挪车牌",
+     "count": 4
+    },
+    {
+     "name": "流苏制作",
+     "count": 4
+    },
+    {
+     "name": "蕾丝网眼开衫",
+     "count": 4
+    },
+    {
+     "name": "富贵马海毛披肩（王晶辉）",
+     "count": 3
+    },
+    {
+     "name": "蕾丝披肩",
+     "count": 3
+    },
+    {
+     "name": "花卉",
+     "count": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>资料索引 · 指尖有温度</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 40 40" fill="none" stroke="#b4654a" stroke-width="2" stroke-linecap="round">
+        <circle cx="20" cy="20" r="13"/><path d="M9 16c7 0 8 8 15 8s8-8 8-8M9 24c7 0 8-8 15-8s8 8 8 8"/>
+        <circle cx="20" cy="20" r="3.2" fill="#b4654a" stroke="none"/>
+      </svg>
+      <span>指尖有温度<small>HANDMADE &amp; BREATH</small></span>
+    </a>
+    <button class="menu-btn" aria-label="打开菜单">☰</button>
+    <nav class="nav-links">
+      <a href="index.html">首页</a><a href="gallery.html">作品画廊</a>
+      <a href="tutorials.html">教程与课程</a><a href="journal.html">参赛与交流</a>
+      <a href="yoga.html">瑜伽</a><a class="active" href="archive.html">资料索引</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap page-head">
+    <span class="eyebrow">THE FULL INDEX</span>
+    <h1>完整资料索引</h1>
+    <p>GitHub Pages 有单仓库 1 GB 的容量上限，因此原始 38.9 GB 资料保留在本地、不整包上传。这里按目录列出历年积累的全貌，方便回查与继续整理。</p>
+    <div class="stats" style="margin-top:28px">
+      <div class="stat"><b>10</b><span>资料文件夹</span></div>
+      <div class="stat"><b>8,591</b><span>文件总数</span></div>
+      <div class="stat"><b>7,601</b><span>图片素材</span></div>
+      <div class="stat"><b>38.9 GB</b><span>本地资料规模</span></div>
+    </div>
+  </div>
+
+  <section class="wrap section-sm" style="padding-top:0">
+    <div class="toolbar">
+      <input class="search" data-archive-search placeholder="搜索文件夹或子目录名称…" aria-label="搜索资料目录" style="min-width:280px">
+      <span class="tiny">点击任意一行展开子目录统计</span>
+    </div>
+    <div data-archive></div>
+    <div class="placeholder-note">
+      <b>关于上线内容：</b>站点目前精选并压缩了 231 张代表图（约 36 MB），其余视频、图纸源文件与软件安装包继续留在本地原目录。日后想补充某个系列的图，只需运行 <code>tools/build_assets.py</code> 重新生成精选与数据，再推送即可。
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><h4>关于这座小站</h4><p>一份私人手作与身心练习的资料陈列。图片经过精选与压缩，完整原始档案仍按分类保存在本地。</p></div>
+      <div><h4>逛一逛</h4><ul><li><a href="index.html">首页</a></li><li><a href="gallery.html">作品画廊</a></li><li><a href="tutorials.html">教程与课程</a></li><li><a href="journal.html">参赛与交流</a></li><li><a href="yoga.html">瑜伽</a></li></ul></div>
+      <div><h4>隐私说明</h4><p>索引只展示目录结构与文件数量统计，不包含账号信息、个人证件或软件注册相关内容。</p></div>
+    </div>
+    <div class="foot-bottom"><span>指尖有温度 · 手作与瑜伽资料馆</span><span>一针一线，一呼一吸</span></div>
+  </div>
+</footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
