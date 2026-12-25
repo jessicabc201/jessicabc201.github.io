@@ -21,9 +21,9 @@
 
 ### 1. 新建仓库
 
-在 GitHub 新建**公开仓库**，命名建议为 `<你的用户名>.github.io`（这样主页地址就是 `https://<你的用户名>.github.io`）。创建时不要勾选初始化 README，或创建后先 `git pull` 合并。
+在 GitHub 新建**公开仓库**，命名建议为 `jessicabc201.github.io`（这样主页地址就是 `https://jessicabc201.github.io`）。创建时不要勾选初始化 README，或创建后先 `git pull` 合并。
 
-### 2. 推送站点（把 `YOUR_USERNAME` 改成你的 GitHub 用户名）
+### 2. 推送站点（把 `jessicabc201` 改成你的 GitHub 用户名）
 
 在本目录打开终端，执行：
 
@@ -33,7 +33,7 @@ git init
 git add .
 git commit -m "Build handmade & yoga archive site"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_USERNAME.github.io.git
+git remote add origin https://github.com/jessicabc201/jessicabc201.github.io.git
 git push -u origin main
 ```
 
@@ -41,7 +41,7 @@ git push -u origin main
 
 进入仓库 **Settings → Pages → Build and deployment**，Source 选择 `Deploy from a branch`，Branch 选 `main`、目录选 `/ (root)`，保存。等待 1–2 分钟即可访问。
 
-> 若创建的是普通仓库（如 `craft-garden`），访问地址为 `https://<你的用户名>.github.io/craft-garden/`；本站点全部使用相对路径，两种仓库都能直接用。
+> 若创建的是普通仓库（如 `craft-garden`），访问地址为 `https://jessicabc201.github.io/craft-garden/`；本站点全部使用相对路径，两种仓库都能直接用。
 > 也可以不使用命令行：在 GitHub 仓库页面点 **Add file → Upload files**，把本目录中的所有文件（含 `.nojekyll`）拖拽上传后提交即可。
 
 ### 4. 自定义署名与域名
