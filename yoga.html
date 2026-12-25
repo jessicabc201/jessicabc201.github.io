@@ -56,11 +56,40 @@
       </article>
     </div>
 
-    <div class="placeholder-note">
-      <b>这一页正在等你的素材。</b>目前工作目录里还没有瑜伽相关图片或笔记；补充时把照片放进 <code>assets/images/yoga/</code>，压缩成 WebP，再在本页加入图片卡片或把条目写进 <code>assets/js/data.js</code> 即可（也可直接告诉我，我来帮你整理排版）。
+  </section>
+
+  <section class="wrap section-sm" id="yoga-videos" style="padding-top:0">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">PRACTICE VIDEOS</span>
+        <h2>跟着练 · 课程视频</h2>
+      </div>
+      <p>瑜伽老师上课的完整记录，按经络养护课与晨练分类。为便于在线观看，视频做了压缩与分段，优先保证动作与讲解清晰。</p>
     </div>
+    <div class="filters" id="yoga-filters" style="margin-bottom:22px">
+      <button class="chip active" data-kind="all">全部</button>
+      <button class="chip" data-kind="经络养护课">经络养护课</button>
+      <button class="chip" data-kind="晨练">晨练</button>
+      <span class="yoga-count" id="yoga-count"></span>
+    </div>
+    <div class="yoga-video-grid" id="yoga-video-grid"></div>
   </section>
 </main>
+
+<div class="video-modal" id="video-modal" aria-hidden="true">
+  <div class="video-dialog">
+    <div class="video-bar">
+      <div><b id="video-title"></b><small id="video-meta"></small></div>
+      <button class="video-close" id="video-close" aria-label="关闭播放器">✕</button>
+    </div>
+    <video id="yoga-player" controls playsinline preload="metadata"></video>
+    <div class="video-nav">
+      <button class="chip" id="video-prev">← 上一节</button>
+      <span id="video-counter"></span>
+      <button class="chip" id="video-next">下一节 →</button>
+    </div>
+  </div>
+</div>
 
 <footer class="site-foot">
   <div class="wrap">
@@ -73,6 +102,7 @@
   </div>
 </footer>
 <script src="assets/js/data.js"></script>
+<script src="assets/js/yoga-data.js"></script>
 <script src="assets/js/app.js"></script>
 </body>
 </html>

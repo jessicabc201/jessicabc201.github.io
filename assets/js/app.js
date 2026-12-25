@@ -207,4 +207,71 @@
       }
     });
   }
+
+  /* 瑜伽课程视频 */
+  const Y = window.YOGA_DATA || [];
+  const grid = document.getElementById("yoga-video-grid");
+  const filterBox = document.getElementById("yoga-filters");
+  const modal = document.getElementById("video-modal");
+  const player = document.getElementById("yoga-player");
+  if (grid && modal && player && Y.length) {
+    let current = [], playIdx = 0;
+    function draw() {
+      let kind = "all";
+      const active = filterBox && filterBox.querySelector(".chip.active");
+      if (active) kind = active.dataset.kind;
+      current = Y.filter(d => kind === "all" || d.kind === kind);
+      grid.innerHTML = current.map((d, i) => `<article class="yoga-video" data-idx="${i}" tabindex="0" role="button" aria-label="播放 ${esc(d.title)}">
+        <div class="cover">
+          <img src="${d.poster}" alt="${esc(d.title)}" loading="lazy">
+          <span class="badge">${esc(d.kind)}</span>
+          <span class="play">▶</span>
+        </div>
+        <div class="body"><h3>${esc(d.title)}</h3><p>约 ${d.durationMin} 分钟 · ${d.sizeMB} MB${d.parts > 1 ? " · 第 " + d.part + "/" + d.parts + " 段" : ""}</p></div>
+      </article>`).join("");
+      grid.querySelectorAll(".yoga-video").forEach(el => {
+        const open = () => play(parseInt(el.dataset.idx, 10));
+        el.addEventListener("click", open);
+        el.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+      });
+      const counter = document.getElementById("yoga-count");
+      if (counter) counter.textContent = `${current.length} 段视频`;
+    }
+    function play(i) {
+      if (!current.length) return;
+      playIdx = (i + current.length) % current.length;
+      const d = current[playIdx];
+      document.getElementById("video-title").textContent = d.title;
+      document.getElementById("video-meta").textContent = `${d.kind} · 约 ${d.durationMin} 分钟 · ${d.sizeMB} MB`;
+      document.getElementById("video-counter").textContent = `${playIdx + 1} / ${current.length}`;
+      player.src = d.file;
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      player.play().catch(() => {});
+    }
+    function close() {
+      player.pause();
+      player.removeAttribute("src");
+      modal.classList.remove("open");
+      modal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    }
+    if (filterBox) filterBox.querySelectorAll(".chip").forEach(btn => btn.addEventListener("click", () => {
+      filterBox.querySelectorAll(".chip").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      draw();
+    }));
+    document.getElementById("video-close").addEventListener("click", close);
+    document.getElementById("video-prev").addEventListener("click", () => play(playIdx - 1));
+    document.getElementById("video-next").addEventListener("click", () => play(playIdx + 1));
+    modal.addEventListener("click", e => { if (e.target === modal) close(); });
+    document.addEventListener("keydown", e => {
+      if (!modal.classList.contains("open")) return;
+      if (e.key === "Escape") close();
+      if (e.key === "ArrowLeft") play(playIdx - 1);
+      if (e.key === "ArrowRight") play(playIdx + 1);
+    });
+    draw();
+  }
 })();

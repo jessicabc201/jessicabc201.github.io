@@ -10,10 +10,11 @@
 | `gallery.html` | 231 件精选作品瀑布流，支持分类筛选、关键词搜索、大图灯箱与键盘翻页 |
 | `tutorials.html` | 《冰花结饰品》课程、步骤说明摘录、丝带绣针法图谱 |
 | `journal.html` | 徐汇华泾杯参赛作品、德国弗莱辛中学来访琵琶结交流 |
-| `yoga.html` | 瑜伽预留板块与呼吸节奏引导（待补素材） |
+| `yoga.html` | 瑜伽老师课程视频（5 讲经络养护课与 5 段晨练，共 30 段）、分类筛选、弹窗播放器与呼吸节奏引导 |
 | `archive.html` | 10 个原始目录、8,591 个文件的完整索引与子目录统计 |
 
-- 精选图片：231 张 WebP（缩略图 + 预览大图），共约 **35.7 MB**，远低于 GitHub Pages 1 GB 上限。
+- 精选图片：231 张 WebP（缩略图 + 预览大图），共约 **35.7 MB**。
+- 瑜伽视频：30 段压缩后的 MP4（含封面），共约 **751 MB**，单文件最大 34.9 MB；整站约 **824 MB**，在 GitHub Pages 1 GB 上限内。原始 14 GB 高清视频仍保存在本地 `D:/00手工站点/瑜伽课/`。
 - 零外部依赖：不引用 CDN、不调用后端，双击本地 `index.html` 即可完整预览。
 - 已做隐私脱敏：页面不展示个人姓名、证件、账号与软件注册相关内容；灯箱中的原始路径只显示到目录层。
 
@@ -54,7 +55,7 @@ git push -u origin main
 | 需求 | 做法 |
 | --- | --- |
 | 更换/增加精选图片 | 修改 `tools/build_assets.py` 中的 `QUOTAS` 配额或过滤词，然后依次运行 `python tools/build_assets.py`、`python tools/build_archive.py`，再 `git add . && git commit && git push` |
-| 补充瑜伽素材 | 将照片放入 `assets/images/yoga/` 并压缩为 WebP，在 `yoga.html` 中加入图片卡片；或告诉我素材位置，由我整理排版 |
+| 更新瑜伽视频 | 原始视频放在 `D:/00手工站点/瑜伽课/`，依次运行 `python tools/build_yoga_videos.py` 和 `python tools/split_yoga_videos.py` 重新转码分段并同步 `assets/js/yoga-data.js`，再 `git add . && git commit && git push` |
 | 修改作品标题与文案 | 图片对应关系在 `assets/data/gallery.json`，站点展示数据在 `assets/js/data.js`（由脚本同步生成） |
 | 检查隐藏文件 | `.nojekyll` 是必需文件，用于避免 GitHub 忽略以 `_` 开头的目录；如在资源管理器中看不到，属正常现象 |
 
@@ -66,8 +67,12 @@ git push -u origin main
 ├── assets/css/style.css
 ├── assets/js/app.js、data.js
 ├── assets/data/gallery.json、archive.json
-├── assets/images/<分类>/          # 231 张精选 WebP
+├── assets/images/<分类>/          # 231 张精选 WebP，另含 yoga/ 视频封面
+├── assets/videos/yoga/            # 30 段压缩瑜伽课程视频
+├── assets/js/yoga-data.js         # 瑜伽课程清单（脚本生成）
 ├── tools/build_assets.py          # 图片精选与压缩脚本
 ├── tools/build_archive.py         # 完整资料目录索引脚本
+├── tools/build_yoga_videos.py     # 瑜伽视频压缩与分段脚本
+├── tools/split_yoga_videos.py     # 大视频无损再拆分脚本（≤36 MB/段）
 └── .nojekyll
 ```
